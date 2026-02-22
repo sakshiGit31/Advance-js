@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advance Javascript</title>
+</head>
+<body>
+    <script>
+        /*
+        var arr1 = [10, 20, 30, 40];
+        // var arr2 = arr1; => arr2 main yaha 5 values aa jaegi arr1 main push krne ke baad.
+        var arr2 = [...arr1]; // after cloning
+        arr1.push(50);
+        console.log(arr1);
+        console.log(arr2);
+        */
+
+
+        /*
+        var arr1 = [10, 20, 30, 40];
+        var arr2 = [50, 60];
+      //  var arr3 = arr1.concat(arr2);
+      
+      // another method for concat
+      // var arr3 = [...arr1, ...arr2];
+      var arr3 = [5, ...arr2, ...arr1,65];
+        console.log(arr3);
+        */ 
+
+     var obj1 = {
+        name: "sakshi bharti",
+        course: "Btech"
+     };
+     var obj2 = {
+        age: 25
+     };
+     var obj3 = {...obj1, ...obj2};
+     console.log(obj3);
+     
+
+        
+    </script>
+</body>
+</html>

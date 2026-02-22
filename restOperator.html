@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advance Javascript</title>
+</head>
+<body>
+    <script>
+
+        // function sum(){
+        //     console.log(arguments);
+
+        //     let sum = 0;
+        //     for (let i in arguments) {
+        //         sum += arguments[i];
+        //     }
+        //     document.write(sum + "<br>");
+        // }
+        // sum(20, 30);
+
+        /* Problem => all are considered as string name and numeric value also */
+       // sum("sakshi bharti", 20, 30, 40);
+
+       /* Rest Operator (ES6)  */
+       function add(name, course, ...args){
+         console.log(arguments);
+
+         //first argument 
+         document.write(`Hello ${name} of ${course} : `);
+
+         //remaining argument(sum)
+         let add = 0;
+         for(let i in args){
+            add += args[i];
+         }
+
+        document.write(add + "<br>");
+       }
+        add("sakshi bharti", "Btech",20,30,40);
+        add("shivangi","BA", 22,33);
+        add("somya parveen", "Bcom", 55, 666, 43, 21, 16);
+
+    </script>
+</body>
+</html>

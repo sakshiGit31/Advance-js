@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Literals</title>
+</head>
+<body>
+    <script>
+                     //old way
+         /*           
+        let name = "sakshi bharti";
+        let course = "Btech";
+        var obj = {
+            name: name,
+            course: course,
+        };
+        console.log(obj);
+        */
+
+        /*
+        let name = "sakshi bharti";
+        let course = "Btech";
+        var obj = {
+            name,
+            course,
+        };
+        console.log(obj);
+        */
+
+        let n = "name";
+        var obj = {
+            [n] : "sakshi bharti",
+            course: "Btech"
+        };
+        console.log(obj);
+        console.log(obj.name);
+
+        // do alag alag string ko concat krke bhi naya name create kree
+        let m = "student";
+        var obj1 = {
+        [m + "name"] : "sakshi bharti",
+            course: "Btech",
+            detail: function(){
+        return `${this.studentname} is student of ${this.course}`
+            }
+        };
+        console.log(obj1);
+        console.log(obj1.detail());
+
+        // another way of write a function
+
+        /*
+         detail(){
+        return `${this.studentname} is student of ${this.course}`
+            }
+       
+        
+        // for calling
+
+        console.log(obj1['detail']());
+
+
+        'detail show'(){
+        return `${this.studentname} is student of ${this.course}`
+        }
+
+        console.log(obj['detail show']());
+        
+        */
+
+        
+        
+    </script>
+</body>
+</html>

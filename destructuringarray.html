@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destructuring Array</title>
+</head>
+<body>
+    <script>
+    let user = ["sakshi bharti", 23, "Indore", ["Female", 22000]];
+
+    let [name, age = 19, city, [gender, salary]] = user;
+
+    console.log(name);
+    console.log(age);
+    console.log(city);
+    console.log(gender);
+    console.log(salary);
+
+    // using rest operator
+    let user1 = ["sakshi bharti", 23, "pune"];
+    let [names, ...args] = user1;
+    console.log(names);
+    console.log(args);
+
+    
+    function user2(){
+        return["sakshi bharti", 23, "sikkim"];
+    }
+    let [naam, saal, sehar] = user2();
+    console.log(sehar);
+    
+    
+    
+    
+    </script>
+</body>
+</html>

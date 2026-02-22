@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destructuring Object</title>
+</head>
+<body>
+    <script>
+        /*
+        let user = ["sakshi bharti", 22];
+        let [name, age] = user;
+        */
+        let user = {
+        name: "sakshi bharti",
+        age: 22, 
+        city: "pune"
+        };
+        let {name, age, city} = user;
+        console.log(name);
+        console.log(age);
+        console.log(city);
+        
+            // not necessary all access
+
+        let user1 = {
+            names: "suhani bharti",
+            ages: 25,
+            cities: "up"
+        }
+        let{names, cities} = user1;
+        console.log(names);
+       // console.log(ages);
+        console.log(cities);
+
+        //OR
+
+        let user2 = {
+            naam: "avni raj",
+            umrr: "27",
+            sehar: "gangtok"
+        }
+
+    let{naam:n, umrr:u, sehar:s} = user2;
+        
+    console.log(n);
+    console.log(u);
+    console.log(s);
+    
+    
+    
+    </script>
+</body>
+</html>
